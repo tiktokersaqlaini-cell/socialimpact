@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Pro APKs - Download Free</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+        }
+        .app-card:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="gradient-bg text-white font-sans min-h-screen">
+
+    <header class="p-6 text-center border-b border-gray-700">
+        <h1 class="text-3xl font-bold text-blue-400"><i class="fas fa-bolt"></i> APK Premium Hub</h1>
+        <p class="text-gray-400 text-sm mt-2">Safe & Tested Premium Mods for Pakistan</p>
+    </header>
+
+    <main class="max-w-4xl mx-auto p-6">
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            
+            <div class="app-card bg-gray-800 p-5 rounded-2xl shadow-lg border border-gray-700">
+                <div class="flex items-center mb-4">
+                    <div class="w-16 h-16 bg-black rounded-xl flex items-center justify-center text-3xl">🎬</div>
+                    <div class="ml-4">
+                        <h2 class="text-xl font-bold">CapCut Pro Mod</h2>
+                        <span class="text-green-400 text-xs font-semibold uppercase">Unlocked v10.5.0</span>
+                    </div>
+                </div>
+                <p class="text-gray-400 text-sm mb-4">All transitions, premium effects, and 4K export enabled. No Watermark.</p>
+                <a href="https://singingfiles.com/show.php?l=0&u=2498737&id=59479" class="block text-center bg-blue-600 hover:bg-blue-700 py-3 rounded-xl font-bold transition">
+                    <i class="fas fa-download mr-2"></i> Download Now
+                </a>
+            </div>
+
+            <div class="app-card bg-gray-800 p-5 rounded-2xl shadow-lg border border-gray-700">
+                <div class="flex items-center mb-4">
+                    <div class="w-16 h-16 bg-red-600 rounded-xl flex items-center justify-center text-3xl">✂️</div>
+                    <div class="ml-4">
+                        <h2 class="text-xl font-bold">Kinemaster Gold</h2>
+                        <span class="text-green-400 text-xs font-semibold uppercase">Full Assets Unlocked</span>
+                    </div>
+                </div>
+                <p class="text-gray-400 text-sm mb-4">Chroma key enabled, multi-layer video support, and no ads for mobile.</p>
+                <a href="https://singingfiles.com/show.php?l=0&u=2498737&id=59479" class="block text-center bg-blue-600 hover:bg-blue-700 py-3 rounded-xl font-bold transition">
+                    <i class="fas fa-download mr-2"></i> Download Now
+                </a>
+            </div>
+
+            <div class="app-card bg-gray-800 p-5 rounded-2xl shadow-lg border border-gray-700">
+                <div class="flex items-center mb-4">
+                    <div class="w-16 h-16 bg-orange-500 rounded-xl flex items-center justify-center text-3xl">🎮</div>
+                    <div class="ml-4">
+                        <h2 class="text-xl font-bold">GFX Tool Pro</h2>
+                        <span class="text-green-400 text-xs font-semibold uppercase">90 FPS Enabled</span>
+                    </div>
+                </div>
+                <p class="text-gray-400 text-sm mb-4">Unlock iPad view and 90 FPS on any device without ban risk. Global/BGMI.</p>
+                <a href="https://singingfiles.com/show.php?l=0&u=2498737&id=59479" class="block text-center bg-blue-600 hover:bg-blue-700 py-3 rounded-xl font-bold transition">
+                    <i class="fas fa-download mr-2"></i> Download Now
+                </a>
+            </div>
+
+            <div class="app-card bg-gray-800 p-5 rounded-2xl shadow-lg border border-gray-700">
+                <div class="flex items-center mb-4">
+                    <div class="w-16 h-16 bg-blue-500 rounded-xl flex items-center justify-center text-3xl">🎨</div>
+                    <div class="ml-4">
+                        <h2 class="text-xl font-bold">Canva Premium</h2>
+                        <span class="text-green-400 text-xs font-semibold uppercase">Free Brand Kit</span>
+                    </div>
+                </div>
+                <p class="text-gray-400 text-sm mb-4">Access millions of premium templates and fonts for your social media.</p>
+                <a href="https://singingfiles.com/show.php?l=0&u=2498737&id=59479" class="block text-center bg-blue-600 hover:bg-blue-700 py-3 rounded-xl font-bold transition">
+                    <i class="fas fa-download mr-2"></i> Download Now
+                </a>
+            </div>
+
+        </div>
+
+        <div class="mt-12 bg-gray-900 p-6 rounded-2xl border border-blue-500/30 text-center">
+            <h3 class="text-lg font-bold mb-2">Notice for Users</h3>
+            <p class="text-gray-400 text-xs">To prevent bot downloads, you must complete one human verification step (Mobile OTP or App Install) before the download starts.</p>
+        </div>
+
+    </main>
+
+    <footer class="p-6 text-center text-gray-500 text-xs">
+        &copy; 2026 Premium APK Hub Pakistan - All rights reserved.
+    </footer>
+
+</body>
+</html>
